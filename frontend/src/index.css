@@ -365,35 +365,266 @@ a { color: inherit; text-decoration: none; }
 .news-card p { color: var(--muted); font-size: 11px; margin: 0; }
 
 /* FOOTER */
+
+/* ================================
+   FOOTER - TSENA'I KAMO
+================================ */
+
 .footer {
-  background: linear-gradient(90deg, #043d0b, #087318);
-  color: white;
-  border-top: 6px solid #6caf2c;
-  padding: 38px 0 15px;
+  background: #102c20;
+  color: #ffffff;
+  margin-top: 80px;
+  padding: 0;
 }
 
-.footer-inner {
-  width: min(1120px, calc(100% - 40px));
-  margin: auto;
+/* Partie supérieure */
+
+.footer-top {
+  background: #1d5138;
+  padding: 45px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-label {
+  color: #b8e6c4;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.footer-top h2 {
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+.footer-top p {
+  color: #d5e8dc;
+  font-size: 14px;
+}
+
+.footer-cta {
+  display: inline-block;
+  background: #ffffff;
+  color: #1d5138;
+  padding: 14px 23px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.footer-cta:hover {
+  background: #c9edce;
+  transform: translateY(-3px);
+}
+
+/* Partie principale */
+
+.footer-main {
+  padding: 65px 8%;
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr 1.5fr;
-  gap: 35px;
+  gap: 40px;
 }
 
-.footer .logo-mark { transform: none; width: 78px; height: 78px; }
-.footer h3 { font-size: 12px; letter-spacing: 1px; }
-.footer p, .footer a { color: #d6e8d6; font-size: 11px; }
-.footer a { display: block; margin: 7px 0; }
-.socials { display: flex; gap: 9px; }
-.socials span {
-  width: 30px;
-  height: 30px;
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-column h3 {
+  font-size: 17px;
+  margin-bottom: 23px;
+  color: #ffffff;
+}
+
+.footer-column > a {
+  color: #b9cfc2;
+  text-decoration: none;
+  margin-bottom: 14px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-column > a:hover {
+  color: #9be0a9;
+  padding-left: 5px;
+}
+
+/* Présentation */
+
+.footer-about .logo {
+  margin-bottom: 15px;
+}
+
+.footer-about p {
+  color: #b9cfc2;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 280px;
+}
+
+/* Réseaux sociaux */
+
+.footer-socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.footer-socials a {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #547563;
   border-radius: 50%;
-  background: white;
-  color: var(--green);
-  display: grid;
-  place-items: center;
-  font-weight: 800;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.footer-socials a:hover {
+  background: #83c994;
+  color: #102c20;
+  transform: translateY(-4px);
+}
+
+/* Newsletter */
+
+.footer-newsletter p {
+  color: #b9cfc2;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.newsletter {
+  width: 100%;
+  display: flex;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 5px;
+  overflow: hidden;
+}
+
+.newsletter input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 12px;
+  font-size: 13px;
+}
+
+.newsletter button {
+  background: #2d8553;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newsletter button:hover {
+  background: #1d5138;
+}
+
+/* Barre inférieure */
+
+.footer-bottom {
+  border-top: 1px solid #345443;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  color: #a8c1b2;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* ================================
+   RESPONSIVE TABLETTE
+================================ */
+
+@media screen and (max-width: 992px) {
+
+  .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px 30px;
+    padding: 50px 6%;
+  }
+
+  .footer-top {
+    padding: 40px 6%;
+  }
+
+}
+
+/* ================================
+   RESPONSIVE MOBILE
+================================ */
+
+@media screen and (max-width: 576px) {
+
+  .footer {
+    margin-top: 50px;
+  }
+
+  .footer-top {
+    padding: 35px 22px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-top h2 {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .footer-top p {
+    line-height: 1.6;
+  }
+
+  .footer-cta {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 45px 25px;
+  }
+
+  .footer-column h3 {
+    margin-bottom: 16px;
+  }
+
+  .footer-about p {
+    max-width: 100%;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    padding: 22px 15px;
+  }
+
 }
 
 .newsletter {
